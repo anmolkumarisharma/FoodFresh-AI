@@ -1,0 +1,14 @@
+freshapples
+freshbanana
+freshoranges
+rottenapples
+rottenbanana
+rottenoranges
+fresh_bread
+fresh_dairy
+fresh_fruits
+fresh_vegetables
+spoiled_bread
+spoiled_dairy
+spoiled_fruits
+spoiled_vegetables
