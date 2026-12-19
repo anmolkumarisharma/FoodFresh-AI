@@ -13,7 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from PIL import Image, UnidentifiedImageError
 
 ROOT = Path(__file__).resolve().parent
-MODEL_PATH = ROOT / "ml_models" / "freshness_model_v3.keras"
+MODEL_PATH = ROOT / "ml_models" / "freshness_model_v3.h5"
 CLASS_NAMES_PATH = ROOT / "ml_models" / "class_names_v3.txt"
 PENDING_DIR = ROOT / "community_data" / "pending_review"
 CSV_PATH = ROOT / "community_data" / "food_records.csv"
